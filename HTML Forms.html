@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Forms</title>
+</head>
+<body>
+    <h1>forms in HTML</h1>
+
+    <!-- form starts here -->
+    <form action="/submit.php">
+        <!--text input for name -->
+        <div>
+            <lable for="name">Name</lable>
+            <input id="name" type ="text" placeholder="Enter Name" required>
+        </div>
+
+
+<!--phone input -->
+        <div>
+            <lable for="ph">Phone</lable>
+            <input id="ph" type ="tel" placeholder="Enter phone" required>
+        </div>
+
+        <!--email input -->
+        <div>
+            <lable for="email">Email</lable>
+            <input id="email" type ="email" placeholder="Enter email" required>
+        </div>
+
+        <!--password input -->
+        <div>
+             <lable for="password">Password</lable>
+            <input id="password" type ="password" placeholder="Enter password" required>
+        </div>
+        <!--date input -->
+        <div>
+            <lable for="dob">Date of birth</lable>
+            <input id="dob" type ="date" required> 
+        </div>
+        <!-- dropdown (select input) for gender -->
+        <div>
+           <lable for="gender">Gender</lable>
+            <select id="gender" required>
+            <option value="" disabled selected>select gender</option>
+            <option value="male">male</opton>
+            <option value="female">female</opton>
+            <option value="other">other</opton>
+        </select>  
+        </div>
+        <!-- radio buttons for Subscription plan-->
+        <div>
+            <p>Subscription plan</p>
+             <input id="basic" type="radio"
+                   name="subscription" value="basic">
+            <label for="basic">Basic</label>
+
+            <input id="premium" type="radio"
+                   name="subscription" value="premium">
+            <label for="premium">Premium</label>
+
+            <input id="vip" type="radio"
+                   name="subscription" value="vip">
+            <label for="vip">VIP</label>
+        </div>
+
+        <!-- textarea for comments -->
+         <div>
+            <lable for="comments">Comments</lable>
+            <textarea id="comments" placeholder="enter your comments" rows="4"></textarea>
+         </div>
+
+         <!--submit button -->
+         <div>
+            <button type="submit">Submit</button>
+         </div>
+    </form>
+    <!--form ends here-->
+
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zomato-Food delivery at your doorstep</title>
+    <style>
+
+/* Universal styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff5f5;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #e23744;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Zomato Logo */
+header div:first-child {
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Navigation */
+header div:last-child {
+    display: flex;
+    gap: 30px;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    text-transform: capitalize;
+    transition: 0.3s;
+}
+
+header a:hover {
+    color: #ffdada;
+    text-decoration: underline;
+}
+
+/* Main Section */
+main {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 15%;
+    background: linear-gradient(
+        135deg,
+        #fff0f0,
+        #ffcccc
+    );
+}
+
+/* Main Heading */
+main div {
+    font-size: 42px;
+    font-weight: bold;
+    color: #e23744;
+    margin-bottom: 25px;
+}
+
+/* Paragraph */
+main p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #555;
+    max-width: 850px;
+}
+
+/* Footer */
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 15px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    header div:last-child {
+        gap: 15px;
+    }
+
+    main {
+        padding: 50px 20px;
+    }
+
+    main div {
+        font-size: 30px;
+    }
+
+    main p {
+        font-size: 16px;
+    }
+}
+
+    </style>
+</head>
+<body>
+    <header>
+        <div>Zomato</div>
+        <div>
+            <a href="/home">home</a>
+            <a href="/about">about</a>
+            <a href="/contact">contact</a>
+        </div>
+    </header>
+
+    <main>
+        <div>
+            Order Food anytime , anywhere
+        </div>
+        <p>
+            Zomato is a major Indian online food ordering, delivery, and dining discovery platform. Owned by Eternal Limited (formerly Zomato), it operates across hundreds of cities in India—including neighborhoods like Rajpur Sonarpur—and offers restaurant discovery, table booking, and delivery
+        </p>
+    </main>
+    <footer>
+        copyright zomato all rights reserved
+    </footer>
+</body>
+</html>
